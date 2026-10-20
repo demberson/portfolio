@@ -1,16 +1,35 @@
-.bio-section {
-    padding: 80px 20px;
+.about-skills-section {
+    padding: 80px 0 40px;
     display: flex;
     justify-content: center;
     width: 100%;
     box-sizing: border-box;
 }
 
+.about-skills-row {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 48px;
+}
+
+.about-column {
+    flex: 1.6 1 0;
+    min-width: 0;
+}
+
+.skills-column {
+    flex: 1 1 280px;
+    min-width: 260px;
+    max-width: 420px;
+}
+
 .bio-wrapper {
     display: flex;
     align-items: center;
     gap: 50px;
-    width: min(1400px, calc(100% - 40px));
+    width: 100%;
+    box-sizing: border-box;
     padding: 28px;
     background: transparent;
     border: none;
@@ -48,10 +67,18 @@
     object-fit: cover;
 }
 
-.bio-content p {
-    color: #ffffff;
-    line-height: 1.7;
-    margin-bottom: 15px;
+.bio-content {
+    text-align: left;
+}
+
+.bio-content p,
+.experience-card p {
+    margin: 0;
+    color: #e5e7eb;
+    line-height: 1.65;
+    text-align: left;
+    width: 100%;
+    align-self: stretch;
 }
 
 .reveal-from-side {
@@ -66,7 +93,7 @@
 }
 
 .home-content-width {
-    width: min(1400px, calc(100% - 40px));
+    width: 100%;
 }
 
 .section-title {
@@ -76,22 +103,25 @@
     text-align: left;
 }
 
-.experience-section,
-.skills-section {
+.experience-section {
     display: flex;
     justify-content: center;
     width: 100%;
     box-sizing: border-box;
-    padding: 20px 20px 40px;
+    padding: 20px 0 40px;
 }
 
 .experience-list {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1fr);
     gap: 20px;
+    width: 100%;
 }
 
 .experience-card {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
     background: transparent;
     border: none;
     border-radius: 16px;
@@ -164,11 +194,6 @@
     white-space: nowrap;
 }
 
-.experience-card p {
-    margin: 0;
-    color: #e5e7eb;
-    line-height: 1.65;
-}
 
 .skills-cloud {
     display: flex;
@@ -186,10 +211,22 @@
     letter-spacing: 0.01em;
 }
 
+@media (max-width: 980px) {
+    .about-skills-row {
+        flex-direction: column;
+    }
+
+    .skills-column {
+        width: 100%;
+        max-width: none;
+        min-width: 0;
+    }
+}
+
 @media (max-width: 768px) {
-    .bio-section {
+    .about-skills-section {
         justify-content: center;
-        padding: 48px 0;
+        padding: 48px 0 16px;
     }
 
     .home-content-width {
@@ -209,8 +246,7 @@
         text-align: center;
     }
 
-    .experience-section,
-    .skills-section {
+    .experience-section {
         padding: 16px 0 28px;
     }
 

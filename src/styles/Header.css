@@ -16,9 +16,10 @@
 .portfolio-title {
   margin: 0;
   color: #fff;
-  font-size: 11rem;
+  font-size: 9rem;
   font-weight: 700;
   font-family: 'Roboto', sans-serif;
+  line-height: 0.95;
   text-decoration: none;
   transition: color 0.3s ease;
 }
@@ -27,26 +28,28 @@
   color: orange;
 }
 
-.github-link {
-  margin-top: 10px;
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-top: 14px;
+}
+
+.social-link {
   color: #fff;
-  font-size: 3.5rem;
+  font-size: 1.35rem;
   font-family: 'Roboto', sans-serif;
   text-decoration: underline;
   transition: color 0.3s ease;
 }
 
-.github-link:hover {
+.social-link:hover {
   color: orange;
 }
 
-.header-separator {
-  width: 30%;
-  height: 1px;
-  background-color: rgba(255, 255, 255, 0.85);
-  margin-top: 150px;
-  margin-bottom: 50px;
-  align-self: flex-start;
+.header-content > .projects-title {
+  margin-top: 72px;
+  margin-bottom: 8px;
 }
 
 .header-nav {
@@ -95,17 +98,19 @@
     align-self: flex-start;
   }
 
-  .github-link {
-    font-size: 1.5rem;
-    margin-top: 15px;
+  .social-links {
+    margin-top: 12px;
     align-self: flex-start;
   }
 
-  .header-separator {
-    width: 80%;
-    margin-top: 50px;
-    margin-bottom: 30px;
-    align-self: center;
+  .social-link {
+    font-size: 1.05rem;
+  }
+
+  .header-content > .projects-title {
+    width: 100%;
+    margin-top: 40px;
+    text-align: center;
   }
 
   .header-nav {
@@ -119,12 +124,5 @@
 
   .nav-button {
     font-size: 2rem;
-  }
-
-  .header-separator {
-    width: 80%;
-    margin-top: 50px;
-    margin-bottom: 30px;
-    align-self: center;
   }
 }

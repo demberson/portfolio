@@ -27,21 +27,43 @@ function Home() {
 
   return (
     <>
-      <section className="bio-section">
-        <div className="home-content-width">
-          <h2 className="section-title">About Me</h2>
-          <div className="bio-wrapper reveal-from-side">
-            <div className="bio-image">
-              <img src="/assets/selfie.jpg" alt="Dillon Emberson" />
+      <section className="about-skills-section">
+        <div className="home-content-width about-skills-row">
+          <div className="about-column">
+            <h2 className="section-title">About Me</h2>
+            <div className="bio-wrapper reveal-from-side">
+              <div className="bio-image">
+                <img src="/assets/selfie.jpg" alt="Dillon Emberson" />
+              </div>
+              <div className="bio-content">
+                <p>
+                  I'm a software developer based in Austin and a recent graduate from Texas State University.
+                  With strong foundations in OOP, data structures, and algorithms, I am eager to grow and apply my skills
+                  to projects that make a real difference. Whether that means improving everyday tools, optimizing systems, or
+                  collaborating with teams to take on meaningful challenges, I'm excited to build software that provides real-world
+                  value.
+                </p>
+              </div>
             </div>
-            <div className="bio-content">
-              <p>
-                I'm a software developer based in Austin and a recent graduate from Texas State University.
-                With strong foundations in OOP, data structures, and algorithms, I am eager to grow and apply my skills
-                to projects that make a real difference. Whether that means improving everyday tools, optimizing systems, or
-                collaborating with teams to take on meaningful challenges, I'm excited to build software that provides real-world
-                value.
-              </p>
+          </div>
+
+          <div className="skills-column">
+            <h2 className="section-title">Skills</h2>
+            <div className="skills-cloud reveal-from-side">
+              <span className="skill-chip">C++</span>
+              <span className="skill-chip">Java</span>
+              <span className="skill-chip">Python</span>
+              <span className="skill-chip">JavaScript</span>
+              <span className="skill-chip">React</span>
+              <span className="skill-chip">HTML/CSS</span>
+              <span className="skill-chip">SQL</span>
+              <span className="skill-chip">Git</span>
+              <span className="skill-chip">REST APIs</span>
+              <span className="skill-chip">OOP</span>
+              <span className="skill-chip">Data Structures</span>
+              <span className="skill-chip">Algorithms</span>
+              <span className="skill-chip">Tableau</span>
+              <span className="skill-chip">p5.js</span>
             </div>
           </div>
         </div>
@@ -77,27 +99,6 @@ function Home() {
         </div>
       </section>
 
-      <section className="skills-section">
-        <div className="home-content-width">
-          <h2 className="section-title">Skills</h2>
-          <div className="skills-cloud reveal-from-side">
-            <span className="skill-chip">C++</span>
-            <span className="skill-chip">Java</span>
-            <span className="skill-chip">Python</span>
-            <span className="skill-chip">JavaScript</span>
-            <span className="skill-chip">React</span>
-            <span className="skill-chip">HTML/CSS</span>
-            <span className="skill-chip">SQL</span>
-            <span className="skill-chip">Git</span>
-            <span className="skill-chip">REST APIs</span>
-            <span className="skill-chip">OOP</span>
-            <span className="skill-chip">Data Structures</span>
-            <span className="skill-chip">Algorithms</span>
-            <span className="skill-chip">Tableau</span>
-            <span className="skill-chip">p5.js</span>
-          </div>
-        </div>
-      </section>
     </>
   );
 }

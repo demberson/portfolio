@@ -9,16 +9,26 @@ function Header() {
           Dillon Emberson
         </Link>
 
-        <a
-          href="https://github.com/demberson"
-          target="_blank"
-          rel="noreferrer"
-          className="github-link"
-        >
-          <i>https://github.com/demberson</i>
-        </a>
+        <div className="social-links">
+          <a
+            href="https://github.com/demberson"
+            target="_blank"
+            rel="noreferrer"
+            className="social-link"
+          >
+            GitHub
+          </a>
+          <a
+            href="https://www.linkedin.com/in/demberson"
+            target="_blank"
+            rel="noreferrer"
+            className="social-link"
+          >
+            LinkedIn
+          </a>
+        </div>
 
-        <div className="header-separator"></div>
+        <h2 className="section-title projects-title">Projects</h2>
 
         <nav className="header-nav">
           <Link to="/gif-to-ascii" className="nav-button">
