@@ -5,11 +5,12 @@ import Home from './pages/Home';
 import GifToAsciiPage from './pages/GifToAsciiPage';
 import EggGamePage from './pages/EggGamePage';
 import UncannyFacePage from './pages/UncannyFacePage';
+import ResumePage from './pages/ResumePage';
 import './styles/App.css';
 
-function App() {
+function SiteLayout() {
   return (
-    <Router>
+    <>
       <SiteBackdrop />
       <div className="app">
         <div className="app-frame">
@@ -24,6 +25,17 @@ function App() {
           </main>
         </div>
       </div>
+    </>
+  );
+}
+
+function App() {
+  return (
+    <Router>
+      <Routes>
+        <Route path="/resume" element={<ResumePage />} />
+        <Route path="*" element={<SiteLayout />} />
+      </Routes>
     </Router>
   );
 }

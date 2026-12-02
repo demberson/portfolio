@@ -26,6 +26,14 @@ function Header() {
           >
             LinkedIn
           </a>
+          <a
+            href="/resume"
+            target="_blank"
+            rel="noreferrer"
+            className="social-link"
+          >
+            Resume
+          </a>
         </div>
 
         <h2 className="section-title projects-title">Projects</h2>
